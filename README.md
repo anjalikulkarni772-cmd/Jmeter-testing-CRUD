@@ -5,5 +5,4 @@ JMeter Testing CRUD
 * **Tool Used:** Apache JMeter.
 * **Status:** 🟢 Completed.
 
----
-_Built by Amruta Kulkarni_
+
