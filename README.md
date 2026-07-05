@@ -1,3 +1,9 @@
-# Jmeter-testing-CRUD
+JMeter Testing CRUD
 
-API testing with Apache JMeter. Performance & Functional Testing of APIs.
+📝 Project Overview
+* **Description:** Performance and functional testing of CRUD APIs.
+* **Tool Used:** Apache JMeter.
+* **Status:** 🟢 Completed.
+
+---
+_Built by Amruta Kulkarni_
